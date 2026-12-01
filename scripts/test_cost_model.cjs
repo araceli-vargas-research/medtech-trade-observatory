@@ -1,0 +1,11 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const base=path.resolve(__dirname,'..');const model=require(path.join(base,'dist/cost-model.js'));const data=JSON.parse(fs.readFileSync(path.join(base,'dist/data/cost-inputs.json')));const imports=JSON.parse(fs.readFileSync(path.join(base,'dist/data/imports.json')));
+for(const c of data.categories)for(const [field,period] of [['annual2025','2025'],['ytd2025','2025-ytd'],['ytd2026','2026-ytd']])assert.equal(c[field],imports.records.filter(r=>r.code===c.code&&r.country==='Canada'&&r.period===period).reduce((a,r)=>a+r.value,0));
+const fixed=model.calculate(data,{baseline:'2025',onward:1});assert.equal(fixed.rows.reduce((a,r)=>a+r.baseline,0),902330230);assert.equal(fixed.totals[2].importerCost,451165115);assert.equal(fixed.totals[2].onwardCost,fixed.totals[2].importerCost);
+const actual=model.calculate(data);assert.equal(actual.rows.length,2);for(const r of actual.rows){assert.equal(r.baseline,r.annual2025*r.ytd2026/r.ytd2025);assert.ok(r.results[0].importerCost<=r.results[1].importerCost);assert.ok(r.results[1].importerCost<=r.results[2].importerCost)}
+for(const opts of [{switchShare:1},{coverage:0}])assert.ok(model.calculate(data,opts).totals.every(s=>s.importerCost===0));assert.ok(model.calculate(data,{onward:0}).totals.every(s=>s.onwardCost===0));assert.throws(()=>model.calculate(data,{coverage:NaN}));assert.throws(()=>model.calculate(data,{growth:2}));assert.throws(()=>model.calculate(data,{baseline:'2027-actual'}));
+const switched=model.calculate(data,{switchShare:.5});assert.equal(switched.totals[1].importerCost,actual.totals[1].importerCost*.5);const changed=model.calculate(data,{growth:.2});assert.ok(Math.abs(changed.totals[1].importerCost/actual.totals[1].importerCost-1.2)<1e-12);
+const exported=model.csv(data,actual);assert.equal(exported.split('\n').length,7);assert.match(exported,/Canada to United States/);assert.match(exported,/onward_share_assumption/);assert.match(exported,/2027-01-01\/2027-12-31/);
+if(process.argv.includes('--write-default'))fs.writeFileSync(path.join(base,'dist/data/cost-scenarios-default.csv'),exported+'\n');
+console.log('Passed: source reconciliation, historical baseline, calculation boundaries, sensitivity, input validation and export.');console.log(JSON.stringify(actual.totals,null,2));

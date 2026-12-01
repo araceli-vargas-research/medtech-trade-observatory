@@ -1,0 +1,32 @@
+series,category,period,value,unit,source
+Canadian domestic merchandise export destinations,United States,2024,75.9,percent,https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/annual/2024
+Canadian domestic merchandise export destinations,Indo-Pacific,2024,10.5,percent,https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/annual/2024
+Canadian domestic merchandise export destinations,Europe & Central Asia,2024,9.5,percent,https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/annual/2024
+Canadian domestic merchandise export destinations,Latin America & Caribbean,2024,2.6,percent,https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/annual/2024
+Canadian domestic merchandise export destinations,Middle East,2024,0.7,percent,https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/annual/2024
+Canadian domestic merchandise export destinations,Africa,2024,0.7,percent,https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/annual/2024
+US imports from Canada,38221900,2025-ytd,338148738,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,38221900,2025-ytd,7.892798623549789,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,38221900,2026-ytd,331979418,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,38221900,2026-ytd,9.738203064377693,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+Change in imports from Canada,38221900,Jan-Sep 2026 vs Jan-Sep 2025,-1.8244397528995093,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,90230000,2025-ytd,76159837,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,90230000,2025-ytd,15.282106279105841,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,90230000,2026-ytd,60606453,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,90230000,2026-ytd,12.45193433332101,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+Change in imports from Canada,90230000,Jan-Sep 2026 vs Jan-Sep 2025,-20.42202900197909,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,90273080,2025-ytd,2650526,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,90273080,2025-ytd,5.003157026237956,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,90273080,2026-ytd,2928950,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,90273080,2026-ytd,6.834216006025787,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+Change in imports from Canada,90273080,Jan-Sep 2026 vs Jan-Sep 2025,10.504480997356747,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,90189060,2025-ytd,412978372,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,90189060,2025-ytd,11.463544075257445,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,90189060,2026-ytd,102412785,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,90189060,2026-ytd,3.339178134918768,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+Change in imports from Canada,90189060,Jan-Sep 2026 vs Jan-Sep 2025,-75.20141684320456,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,38229000,2025-ytd,15189485,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,38229000,2025-ytd,12.409532036530031,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+US imports from Canada,38229000,2026-ytd,14295930,USD,https://dataweb.usitc.gov/trade/search/Import/HTS
+Canada share of US imports,38229000,2026-ytd,16.472693300616395,percent,https://dataweb.usitc.gov/trade/search/Import/HTS
+Change in imports from Canada,38229000,Jan-Sep 2026 vs Jan-Sep 2025,-5.882720842740885,percent,https://dataweb.usitc.gov/trade/search/Import/HTS

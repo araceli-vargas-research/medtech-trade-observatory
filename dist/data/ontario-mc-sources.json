@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "id": "ontario-data",
+      "url": "https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip",
+      "checkedOrRetrieved": "2026-11-26",
+      "use": "Existing Ontario import extract; not re-downloaded",
+      "limitation": "Province of clearance, not consumption or hospital procurement"
+    },
+    {
+      "id": "finance-list",
+      "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs/complete-list-us-products-subject-to-counter-tariffs.html",
+      "checkedOrRetrieved": "2026-12-01",
+      "use": "Downloaded official list and parsed tariff-item prefixes",
+      "limitation": "No matches among selected five; scoped measure check only"
+    },
+    {
+      "id": "cbsa-notice",
+      "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html",
+      "checkedOrRetrieved": "2026-12-01",
+      "use": "Successful direct download; applicability and entry context",
+      "limitation": "Not proof of any selected group tariff"
+    },
+    {
+      "id": "canadian-order",
+      "url": "https://orders-in-council.canada.ca/attachment.php?attach=48943&lang=en",
+      "checkedOrRetrieved": "2026-12-01",
+      "use": "Linked legal order reviewed; no selected headings found",
+      "limitation": "Exceptions and entry treatment separate"
+    },
+    {
+      "id": "nyfed",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/",
+      "checkedOrRetrieved": "2026-12-01",
+      "use": "90% U.S. border pass-through research benchmark",
+      "limitation": "Transferred fixed assumption; no Ontario-specific estimate"
+    }
+  ],
+  "policyAudit": {
+    "checked": "2026-12-01",
+    "codesExamined": 2777,
+    "matchingItems": {
+      "901831": [],
+      "901814": [],
+      "902214": [],
+      "901813": [],
+      "902213": []
+    },
+    "listUrl": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs/complete-list-us-products-subject-to-counter-tariffs.html",
+    "snapshotSha256": "cd7ecc831d3909b904219a6f4810fde5cd1ca96a9e0cda788fbd09265cf22317",
+    "scope": "No match in this counter-tariff list; not a determination of all duties or entry eligibility."
+  },
+  "dataSourceHashes": {
+    "ontario-sourcing-2025.csv": "b8c56e0f4763013bd2c30b62c2a75f3a251b692813979dc9075bc810665b84f9",
+    "ontario_medtech_cimt_hs6_2023-01_2026-09.csv": "c11dc1ce8dc2b61f7f984011f9f6136ef7a1952def202cf4ff9235641cc9a2fa"
+  }
+}

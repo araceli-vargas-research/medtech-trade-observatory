@@ -1,0 +1,71 @@
+{
+  "archive_sha256": "b4e36e0cfd5e8a3927cf76a7a16fc820dd599320757f134891c7494990f6f777",
+  "archive_bytes": 86840318,
+  "raw_rows": 28239,
+  "months": [
+    "202501",
+    "202502",
+    "202503",
+    "202504",
+    "202505",
+    "202506",
+    "202507",
+    "202508",
+    "202509",
+    "202510",
+    "202511",
+    "202512"
+  ],
+  "category_count": 35,
+  "provided_country_rows": 1501,
+  "raw_country_keys": 1501,
+  "country_value_mismatches": [],
+  "missing_zero_only_rows": [],
+  "concentration_mismatches": [],
+  "total_cad": 9611291551,
+  "canadian_origin_cad": 65102884,
+  "us_cad": 4152448352,
+  "namibia_cad": 963,
+  "top_origins": [
+    {
+      "code": "US",
+      "country": "United States of America",
+      "value": 4152448352
+    },
+    {
+      "code": "MX",
+      "country": "Mexico",
+      "value": 1114097837
+    },
+    {
+      "code": "IE",
+      "country": "Ireland",
+      "value": 577627506
+    },
+    {
+      "code": "CN",
+      "country": "China",
+      "value": 498187096
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
+      "value": 417269215
+    },
+    {
+      "code": "JP",
+      "country": "Japan",
+      "value": 356739526
+    },
+    {
+      "code": "CR",
+      "country": "Costa Rica",
+      "value": 256785101
+    },
+    {
+      "code": "CH",
+      "country": "Switzerland",
+      "value": 248321333
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cbp",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931",
+    "published": "2026-10-29",
+    "checked": "2026-12-01",
+    "use": "Statutory policy; 50% additional rate; entry treatment",
+    "limitation": "Read official guidance; selected scope retained; not a measured effective rate"
+  },
+  {
+    "id": "nyfed",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/",
+    "published": "2026-10-06",
+    "checked": "2026-12-01",
+    "use": "Broad U.S. import incidence benchmark",
+    "limitation": "Broad goods, not category-specific or patient prices"
+  },
+  {
+    "id": "medical-study",
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/739621",
+    "published": "2026-02-27",
+    "checked": "2026-12-01",
+    "use": "Medical-goods research lead",
+    "limitation": "Abstract reviewed only; coefficient not adopted; methods inaccessible"
+  },
+  {
+    "id": "usitc-research",
+    "url": "https://www.usitc.gov/press_room/news_release/2023/er0315_63679.htm",
+    "published": "2023-03-15",
+    "checked": "2026-12-01",
+    "use": "Historical near-full pass-through context",
+    "limitation": "Other policy episode and goods"
+  },
+  {
+    "id": "census-schedule",
+    "url": "https://www.census.gov/foreign-trade/schedule.html",
+    "published": null,
+    "checked": "2026-12-01",
+    "use": "Detailed release availability",
+    "limitation": "Schedule checked; not a new dataset download"
+  },
+  {
+    "id": "dataweb-timing",
+    "url": "https://www.usitc.gov/faq/question/when_are_data_updated_each_month.htm",
+    "published": null,
+    "checked": "2026-12-01",
+    "use": "DataWeb release lag",
+    "limitation": "About three business days after Census"
+  }
+]

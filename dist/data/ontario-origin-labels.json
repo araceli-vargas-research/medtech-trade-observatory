@@ -1,0 +1,142 @@
+{
+  "901890": {
+    "name": "Other medical, surgical, dental or veterinary instruments",
+    "group": "medical"
+  },
+  "382219": {
+    "name": "Diagnostic and laboratory reagents",
+    "group": "mixed"
+  },
+  "901819": {
+    "name": "Other electro-diagnostic apparatus",
+    "group": "medical"
+  },
+  "902139": {
+    "name": "Other artificial body parts",
+    "group": "medical"
+  },
+  "901839": {
+    "name": "Catheters, cannulae and similar instruments",
+    "group": "medical"
+  },
+  "902110": {
+    "name": "Orthopaedic or fracture appliances",
+    "group": "medical"
+  },
+  "902190": {
+    "name": "Other appliances worn, carried or implanted",
+    "group": "medical"
+  },
+  "902131": {
+    "name": "Artificial joints",
+    "group": "medical"
+  },
+  "901831": {
+    "name": "Syringes, with or without needles",
+    "group": "medical"
+  },
+  "902000": {
+    "name": "Other breathing appliances and gas masks",
+    "group": "mixed"
+  },
+  "901849": {
+    "name": "Other dental instruments",
+    "group": "medical"
+  },
+  "901920": {
+    "name": "Ozone, oxygen or aerosol therapy; artificial respiration apparatus",
+    "group": "medical"
+  },
+  "901832": {
+    "name": "Tubular metal needles and suture needles",
+    "group": "medical"
+  },
+  "901910": {
+    "name": "Massage and mechano-therapy apparatus",
+    "group": "mixed"
+  },
+  "902300": {
+    "name": "Demonstration instruments (instructional)",
+    "group": "mixed"
+  },
+  "901850": {
+    "name": "Other ophthalmic instruments",
+    "group": "medical"
+  },
+  "902290": {
+    "name": "X-ray and radiation apparatus parts",
+    "group": "mixed"
+  },
+  "902219": {
+    "name": "X-ray apparatus, other uses",
+    "group": "mixed"
+  },
+  "902129": {
+    "name": "Other dental fittings",
+    "group": "medical"
+  },
+  "901812": {
+    "name": "Ultrasonic scanning apparatus",
+    "group": "medical"
+  },
+  "902214": {
+    "name": "Other X-ray apparatus, medical, surgical or veterinary",
+    "group": "medical"
+  },
+  "902730": {
+    "name": "Spectrometers and spectrophotometers (optical)",
+    "group": "mixed"
+  },
+  "902212": {
+    "name": "Computed tomography apparatus",
+    "group": "medical"
+  },
+  "901813": {
+    "name": "Magnetic resonance imaging apparatus",
+    "group": "medical"
+  },
+  "902230": {
+    "name": "X-ray tubes",
+    "group": "mixed"
+  },
+  "901811": {
+    "name": "Electro-cardiographs",
+    "group": "medical"
+  },
+  "902121": {
+    "name": "Artificial teeth",
+    "group": "medical"
+  },
+  "901820": {
+    "name": "Ultraviolet or infrared apparatus",
+    "group": "medical"
+  },
+  "902140": {
+    "name": "Hearing aids",
+    "group": "medical"
+  },
+  "902150": {
+    "name": "Pacemakers",
+    "group": "medical"
+  },
+  "901841": {
+    "name": "Dental drill engines",
+    "group": "medical"
+  },
+  "901814": {
+    "name": "Scintigraphic apparatus",
+    "group": "medical"
+  },
+  "902229": {
+    "name": "Alpha, beta or gamma apparatus, other uses",
+    "group": "mixed"
+  },
+  "902221": {
+    "name": "Alpha, beta or gamma apparatus, medical",
+    "group": "medical"
+  },
+  "902213": {
+    "name": "Other X-ray apparatus, dental",
+    "group": "medical"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "assumptions": {
+    "trials": 10000,
+    "seed": 20261201,
+    "baseline": "2026-pattern",
+    "rate": 0.1,
+    "passThrough": 0.9,
+    "valueSpread": 0.1,
+    "switchMode": 0.1,
+    "switchMax": 0.3,
+    "coverage": 1,
+    "bootstrap": true
+  },
+  "total": {
+    "p05": 12810717.120087706,
+    "median": 15654570.484822288,
+    "p95": 19082787.908110537,
+    "mean": 15748142.09584402
+  },
+  "rows": [
+    {
+      "hs6": "901831",
+      "product": "Syringes, with or without needles",
+      "baselineUS": 135603896.89659756,
+      "referenceWorld": 215790593,
+      "observedUnitShare": 0.8116535249644223,
+      "observedValueShare": 0.6603998581161507,
+      "observedYtdChange": -0.048447640644273426,
+      "stats": {
+        "p05": 8974957.077638155,
+        "median": 10581296.298468653,
+        "p95": 12164047.084255768,
+        "mean": 10574873.051141795
+      }
+    },
+    {
+      "hs6": "901814",
+      "product": "Scintigraphic (nuclear medicine) apparatus",
+      "baselineUS": 2489822.8106199214,
+      "referenceWorld": 8486486,
+      "observedUnitShare": 0.7913571910871033,
+      "observedValueShare": 0.44845887921101857,
+      "observedYtdChange": -0.3457888900689673,
+      "stats": {
+        "p05": 72446.94036068667,
+        "median": 186937.1772217923,
+        "p95": 346249.1098714291,
+        "mean": 194368.9502041993
+      }
+    },
+    {
+      "hs6": "902214",
+      "product": "Medical X-ray apparatus",
+      "baselineUS": 43876684.73533516,
+      "referenceWorld": 63073640,
+      "observedUnitShare": 0.7512970168612192,
+      "observedValueShare": 0.5006815049836985,
+      "observedYtdChange": 0.389390616418789,
+      "stats": {
+        "p05": 1991949.6723481165,
+        "median": 3287573.0182534326,
+        "p95": 5297623.993919406,
+        "mean": 3409697.547369689
+      }
+    },
+    {
+      "hs6": "901813",
+      "product": "Magnetic resonance imaging apparatus",
+      "baselineUS": 18952352.424608923,
+      "referenceWorld": 68086273,
+      "observedUnitShare": 0.6956652618904274,
+      "observedValueShare": 0.25066165686584135,
+      "observedYtdChange": 0.11049256651838824,
+      "stats": {
+        "p05": 1131163.9265413901,
+        "median": 1468999.1883509066,
+        "p95": 1860851.0277266311,
+        "mean": 1478578.408956113
+      }
+    },
+    {
+      "hs6": "902213",
+      "product": "Dental X-ray apparatus",
+      "baselineUS": 1160034.9650285693,
+      "referenceWorld": 17054298,
+      "observedUnitShare": 0.6602882116702102,
+      "observedValueShare": 0.08895974492764229,
+      "observedYtdChange": -0.2353834337443006,
+      "stats": {
+        "p05": 69971.30806920865,
+        "median": 89921.44713538681,
+        "p95": 113708.57903721958,
+        "mean": 90624.13817207681
+      }
+    }
+  ]
+}

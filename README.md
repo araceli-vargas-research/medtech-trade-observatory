@@ -46,3 +46,12 @@ For automatic Cloudflare deployments, connect this GitHub repository to that Wor
 ## Opening design
 
 The trade dashboard uses a responsive split introduction, a navy policy summary and native expandable overview questions. `dist/story.css` contains these presentation styles; the shared `dist/typography.css` retains 16px body copy, 1.6 line-height and a 70-character reading measure. The laboratory photo is illustrative and credited to CDC via Unsplash; its source and license are recorded in `dist/images/sources.json`. The underlying trade data and explorer calculations are unchanged.
+
+
+## December 1, 2026: verified work 2 implementation
+
+The production assets now include the CCC version of work 2: monthly and Canada trade charts, Ontario sourcing and independently verified 35-group origin concentration, a five-group Ontario Monte Carlo stress test, and separate U.S. cost sensitivity scenarios. Methods, sources and downloads are bundled under dist/data. Ontario shocks are explicitly hypothetical; the Fed's 90% U.S. border pass-through is a transferred assumption. See the respective cost-methodology.md, ontario-mc-methodology.md and ontario-origins-review.md for scope and limitations.
+
+The historical Canadian procurement page remains at canada.html. Its canada.js is preserved; the added trade charts use canada-trade-charts.js. The homepage navigation links both views.
+
+Checks: node scripts/test_canada_model.js; node scripts/test_cost_model.cjs; node scripts/test_ontario_mc.cjs; python3 scripts/test_ontario_origins.py. Reproducible builders are in scripts; policy-check snapshots are outside dist under research/ontario-monte-carlo. More implementation notes: research/work2-implementation-notes.md. Deploy the existing Worker with wrangler deploy using wrangler.jsonc.

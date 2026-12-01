@@ -1,0 +1,55 @@
+{
+  "verified_on": "2026-11-26",
+  "origin": "Canada",
+  "destination": "United States",
+  "authority": "Section 338; Proclamation 11076",
+  "additional_rate": 0.5,
+  "coverage_effective": "2026-10-30T00:01:00-04:00",
+  "chapter99": "9903.03.14",
+  "selected_codes": [
+    "38221900",
+    "38229000",
+    "90189060",
+    "90230000",
+    "90273080"
+  ],
+  "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-10-30/pdf/2026-22292.pdf",
+    "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931"
+  ],
+  "observed_post_expansion_duties": null,
+  "trade_data_cutoff": "2026-09-30",
+  "exceptions": "Consult CBP guidance for Chapter 98, civil aircraft, drawback and other entry-specific treatment.",
+  "scope_tiers": {
+    "main": [
+      "38221900",
+      "90189060"
+    ],
+    "broader_sensitivity": [
+      "90230000",
+      "90273080"
+    ],
+    "excluded_from_headline": [
+      "38229000"
+    ]
+  },
+  "october_30_addition_confirmed_in_annex_I_part_B": {
+    "38221900": true,
+    "90189060": true,
+    "90230000": null,
+    "90273080": null,
+    "38229000": null
+  },
+  "duty_estimates": "No observed duty collections presented. Separate 2027 conditional importer-cost sensitivity scenarios added 2026-12-01; they are not collected-duty forecasts.",
+  "october_30_addition_shown_bold_on_cbp_list": {
+    "38221900": true,
+    "90189060": true,
+    "90230000": true,
+    "90273080": true,
+    "38229000": true,
+    "90314990": false
+  },
+  "cbp_list": "Section 338 Canada Modified HTS LIST 10.25.2026.pdf; new classifications in bold; checked 2026-11-26 by font in the PDF",
+  "scenario_methodology": "cost-methodology.md",
+  "scenario_policy_checked": "2026-12-01"
+}

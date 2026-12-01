@@ -1,0 +1,1539 @@
+{
+  "year": 2025,
+  "retrieved": "2026-11-26",
+  "verified": "2026-12-01",
+  "total_cad": 9611291551,
+  "canadian_origin_cad": 65102884,
+  "foreign_cad": 9546188667,
+  "origins": [
+    {
+      "code": "US",
+      "country": "United States",
+      "cad": 4152448352,
+      "share": 0.4349849449712327
+    },
+    {
+      "code": "MX",
+      "country": "Mexico",
+      "cad": 1114097837,
+      "share": 0.1167060358707658
+    },
+    {
+      "code": "IE",
+      "country": "Ireland",
+      "cad": 577627506,
+      "share": 0.0605087041697371
+    },
+    {
+      "code": "CN",
+      "country": "China",
+      "cad": 498187096,
+      "share": 0.05218701550726433
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
+      "cad": 417269215,
+      "share": 0.04371055607170727
+    },
+    {
+      "code": "JP",
+      "country": "Japan",
+      "cad": 356739526,
+      "share": 0.03736983820916977
+    },
+    {
+      "code": "CR",
+      "country": "Costa Rica",
+      "cad": 256785101,
+      "share": 0.02689922753021575
+    },
+    {
+      "code": "CH",
+      "country": "Switzerland",
+      "cad": 248321333,
+      "share": 0.02601261526062399
+    },
+    {
+      "code": "SG",
+      "country": "Singapore",
+      "cad": 239334367,
+      "share": 0.025071195987080106
+    },
+    {
+      "code": "DK",
+      "country": "Denmark",
+      "cad": 177973193,
+      "share": 0.018643376870942373
+    },
+    {
+      "code": "GB",
+      "country": "United Kingdom",
+      "cad": 154454080,
+      "share": 0.01617965927427443
+    },
+    {
+      "code": "MY",
+      "country": "Malaysia",
+      "cad": 145258223,
+      "share": 0.015216357864593627
+    },
+    {
+      "code": "AU",
+      "country": "Australia",
+      "cad": 122465685,
+      "share": 0.012828751795294892
+    },
+    {
+      "code": "VN",
+      "country": "Viet Nam",
+      "cad": 118309513,
+      "share": 0.012393376783865736
+    },
+    {
+      "code": "FR",
+      "country": "France",
+      "cad": 105684505,
+      "share": 0.011070858610341353
+    },
+    {
+      "code": "DO",
+      "country": "Dominican Republic",
+      "cad": 100703634,
+      "share": 0.010549093204926913
+    },
+    {
+      "code": "KR",
+      "country": "Korea, South",
+      "cad": 91927209,
+      "share": 0.009629728911369734
+    },
+    {
+      "code": "IL",
+      "country": "Israel",
+      "cad": 82892053,
+      "share": 0.008683261549873577
+    },
+    {
+      "code": "AT",
+      "country": "Austria",
+      "cad": 77414648,
+      "share": 0.008109482297119573
+    },
+    {
+      "code": "NL",
+      "country": "Netherlands",
+      "cad": 66272018,
+      "share": 0.0069422489238133555
+    },
+    {
+      "code": "IT",
+      "country": "Italy",
+      "cad": 61132724,
+      "share": 0.006403888099480823
+    },
+    {
+      "code": "SE",
+      "country": "Sweden",
+      "cad": 47365300,
+      "share": 0.004961697453533054
+    },
+    {
+      "code": "FI",
+      "country": "Finland",
+      "cad": 35591994,
+      "share": 0.0037283983421611123
+    },
+    {
+      "code": "PL",
+      "country": "Poland",
+      "cad": 35131146,
+      "share": 0.0036801227406539796
+    },
+    {
+      "code": "TW",
+      "country": "Taiwan",
+      "cad": 31028920,
+      "share": 0.003250398780328233
+    },
+    {
+      "code": "ES",
+      "country": "Spain",
+      "cad": 23707127,
+      "share": 0.0024834127867127353
+    },
+    {
+      "code": "CZ",
+      "country": "Czechia",
+      "cad": 20636101,
+      "share": 0.002161710994811622
+    },
+    {
+      "code": "TH",
+      "country": "Thailand",
+      "cad": 19919032,
+      "share": 0.0020865952575248848
+    },
+    {
+      "code": "IN",
+      "country": "India",
+      "cad": 17560189,
+      "share": 0.0018394973756074415
+    },
+    {
+      "code": "BG",
+      "country": "Bulgaria",
+      "cad": 17445579,
+      "share": 0.0018274915370473685
+    },
+    {
+      "code": "LT",
+      "country": "Lithuania",
+      "cad": 15760324,
+      "share": 0.0016509545903362986
+    },
+    {
+      "code": "BR",
+      "country": "Brazil",
+      "cad": 15713432,
+      "share": 0.0016460424728791923
+    },
+    {
+      "code": "TR",
+      "country": "T\u00fcrkiye",
+      "cad": 13450254,
+      "share": 0.001408965867864719
+    },
+    {
+      "code": "HU",
+      "country": "Hungary",
+      "cad": 10260520,
+      "share": 0.0010748289561329702
+    },
+    {
+      "code": "NO",
+      "country": "Norway",
+      "cad": 9941405,
+      "share": 0.001041400431814868
+    },
+    {
+      "code": "BE",
+      "country": "Belgium",
+      "cad": 9382805,
+      "share": 0.0009828849321232465
+    },
+    {
+      "code": "HK",
+      "country": "Hong Kong",
+      "cad": 8969693,
+      "share": 0.0009396098603212322
+    },
+    {
+      "code": "PH",
+      "country": "Philippines",
+      "cad": 7008719,
+      "share": 0.000734190287295314
+    },
+    {
+      "code": "IS",
+      "country": "Iceland",
+      "cad": 6082415,
+      "share": 0.0006371563785478241
+    },
+    {
+      "code": "SI",
+      "country": "Slovenia",
+      "cad": 5715642,
+      "share": 0.0005987354953247751
+    },
+    {
+      "code": "RO",
+      "country": "Romania",
+      "cad": 4999926,
+      "share": 0.0005237614899948636
+    },
+    {
+      "code": "PK",
+      "country": "Pakistan",
+      "cad": 4902608,
+      "share": 0.0005135670549805613
+    },
+    {
+      "code": "ID",
+      "country": "Indonesia",
+      "cad": 4377271,
+      "share": 0.0004585359825468029
+    },
+    {
+      "code": "NZ",
+      "country": "New Zealand",
+      "cad": 1660932,
+      "share": 0.00017398901885750883
+    },
+    {
+      "code": "TN",
+      "country": "Tunisia",
+      "cad": 1392032,
+      "share": 0.00014582070903459968
+    },
+    {
+      "code": "EE",
+      "country": "Estonia",
+      "cad": 1293080,
+      "share": 0.00013545510623208385
+    },
+    {
+      "code": "LV",
+      "country": "Latvia",
+      "cad": 1242357,
+      "share": 0.00013014167678192611
+    },
+    {
+      "code": "AR",
+      "country": "Argentina",
+      "cad": 1234945,
+      "share": 0.00012936524125791197
+    },
+    {
+      "code": "RS",
+      "country": "Serbia",
+      "cad": 982737,
+      "share": 0.00010294548267175998
+    },
+    {
+      "code": "KH",
+      "country": "Cambodia",
+      "cad": 899806,
+      "share": 9.425814127375449e-05
+    },
+    {
+      "code": "UA",
+      "country": "Ukraine",
+      "cad": 762831,
+      "share": 7.99094828952012e-05
+    },
+    {
+      "code": "BD",
+      "country": "Bangladesh",
+      "cad": 730490,
+      "share": 7.652163868552212e-05
+    },
+    {
+      "code": "CL",
+      "country": "Chile",
+      "cad": 696041,
+      "share": 7.291297336350874e-05
+    },
+    {
+      "code": "NI",
+      "country": "Nicaragua",
+      "cad": 454733,
+      "share": 4.763503172443638e-05
+    },
+    {
+      "code": "CO",
+      "country": "Colombia",
+      "cad": 444400,
+      "share": 4.655261020937457e-05
+    },
+    {
+      "code": "ZA",
+      "country": "South Africa",
+      "cad": 415392,
+      "share": 4.35139105762658e-05
+    },
+    {
+      "code": "GT",
+      "country": "Guatemala",
+      "cad": 393471,
+      "share": 4.1217601466455494e-05
+    },
+    {
+      "code": "TT",
+      "country": "Trinidad and Tobago",
+      "cad": 379329,
+      "share": 3.973617254300595e-05
+    },
+    {
+      "code": "GE",
+      "country": "Georgia",
+      "cad": 372973,
+      "share": 3.907035708285567e-05
+    },
+    {
+      "code": "GR",
+      "country": "Greece",
+      "cad": 322217,
+      "share": 3.3753470755702175e-05
+    },
+    {
+      "code": "SK",
+      "country": "Slovakia",
+      "cad": 314529,
+      "share": 3.2948123169541796e-05
+    },
+    {
+      "code": "LK",
+      "country": "Sri Lanka",
+      "cad": 243807,
+      "share": 2.5539721506113827e-05
+    },
+    {
+      "code": "IR",
+      "country": "Iran",
+      "cad": 209586,
+      "share": 2.1954940061525605e-05
+    },
+    {
+      "code": "SC",
+      "country": "Seychelles",
+      "cad": 200016,
+      "share": 2.095244573275937e-05
+    },
+    {
+      "code": "PT",
+      "country": "Portugal",
+      "cad": 197135,
+      "share": 2.065064989564594e-05
+    },
+    {
+      "code": "MS",
+      "country": "Montserrat",
+      "cad": 127556,
+      "share": 1.33619818808888e-05
+    },
+    {
+      "code": "BA",
+      "country": "Bosnia and Herzegovina",
+      "cad": 93591,
+      "share": 9.804017421479693e-06
+    },
+    {
+      "code": "LU",
+      "country": "Luxembourg",
+      "cad": 85736,
+      "share": 8.981175942643874e-06
+    },
+    {
+      "code": "MT",
+      "country": "Malta",
+      "cad": 67122,
+      "share": 7.031287809346624e-06
+    },
+    {
+      "code": "PA",
+      "country": "Panama",
+      "cad": 49759,
+      "share": 5.21244674034264e-06
+    },
+    {
+      "code": "MK",
+      "country": "Macedonia, North",
+      "cad": 44931,
+      "share": 4.706695160480217e-06
+    },
+    {
+      "code": "SZ",
+      "country": "Eswatini",
+      "cad": 42469,
+      "share": 4.448791185827922e-06
+    },
+    {
+      "code": "CY",
+      "country": "Cyprus",
+      "cad": 41755,
+      "share": 4.373996938101789e-06
+    },
+    {
+      "code": "AF",
+      "country": "Afghanistan",
+      "cad": 36891,
+      "share": 3.864474219698554e-06
+    },
+    {
+      "code": "KE",
+      "country": "Kenya",
+      "cad": 34622,
+      "share": 3.626787737778952e-06
+    },
+    {
+      "code": "HR",
+      "country": "Croatia",
+      "cad": 33253,
+      "share": 3.483379719379686e-06
+    },
+    {
+      "code": "CK",
+      "country": "Cook Islands",
+      "cad": 32758,
+      "share": 3.4315265644435017e-06
+    },
+    {
+      "code": "DM",
+      "country": "Dominica",
+      "cad": 32277,
+      "share": 3.3811399633843e-06
+    },
+    {
+      "code": "MO",
+      "country": "Macao",
+      "cad": 29385,
+      "share": 3.078191833938955e-06
+    },
+    {
+      "code": "SL",
+      "country": "Sierra Leone",
+      "cad": 29150,
+      "share": 3.053574679575312e-06
+    },
+    {
+      "code": "NC",
+      "country": "New Caledonia",
+      "cad": 26071,
+      "share": 2.7310375804874087e-06
+    },
+    {
+      "code": "AM",
+      "country": "Armenia",
+      "cad": 23834,
+      "share": 2.496703221715197e-06
+    },
+    {
+      "code": "BB",
+      "country": "Barbados",
+      "cad": 23532,
+      "share": 2.4650675595117062e-06
+    },
+    {
+      "code": "MZ",
+      "country": "Mozambique",
+      "cad": 19292,
+      "share": 2.0209112424825702e-06
+    },
+    {
+      "code": "UY",
+      "country": "Uruguay",
+      "cad": 18719,
+      "share": 1.960887287374623e-06
+    },
+    {
+      "code": "MA",
+      "country": "Morocco",
+      "cad": 14706,
+      "share": 1.5405100939222827e-06
+    },
+    {
+      "code": "SA",
+      "country": "Saudi Arabia",
+      "cad": 14497,
+      "share": 1.5186165396158937e-06
+    },
+    {
+      "code": "ME",
+      "country": "Montenegro",
+      "cad": 14186,
+      "share": 1.4860380927772e-06
+    },
+    {
+      "code": "AL",
+      "country": "Albania",
+      "cad": 13869,
+      "share": 1.4528311228483705e-06
+    },
+    {
+      "code": "SX",
+      "country": "Sint Maarten (Dutch part)",
+      "cad": 13664,
+      "share": 1.4313565839354053e-06
+    },
+    {
+      "code": "UM",
+      "country": "United States Minor Outlying Islands",
+      "cad": 11539,
+      "share": 1.2087546561790575e-06
+    },
+    {
+      "code": "BM",
+      "country": "Bermuda",
+      "cad": 10320,
+      "share": 1.0810597150331808e-06
+    },
+    {
+      "code": "KZ",
+      "country": "Kazakhstan",
+      "cad": 9938,
+      "share": 1.041043744961216e-06
+    },
+    {
+      "code": "BL",
+      "country": "Saint Barth\u00e9lemy",
+      "cad": 9750,
+      "share": 1.0213500214703016e-06
+    },
+    {
+      "code": "NG",
+      "country": "Nigeria",
+      "cad": 8082,
+      "share": 8.466206024126131e-07
+    },
+    {
+      "code": "RU",
+      "country": "Russian Federation",
+      "cad": 7938,
+      "share": 8.315360482493594e-07
+    },
+    {
+      "code": "PE",
+      "country": "Peru",
+      "cad": 7075,
+      "share": 7.411334771181933e-07
+    },
+    {
+      "code": "AE",
+      "country": "United Arab Emirates",
+      "cad": 5428,
+      "share": 5.686038888759792e-07
+    },
+    {
+      "code": "AD",
+      "country": "Andorra",
+      "cad": 5374,
+      "share": 5.62947181064759e-07
+    },
+    {
+      "code": "TL",
+      "country": "Timor-Leste",
+      "cad": 5299,
+      "share": 5.550906424380644e-07
+    },
+    {
+      "code": "VE",
+      "country": "Venezuela",
+      "cad": 4357,
+      "share": 4.564125172867799e-07
+    },
+    {
+      "code": "CC",
+      "country": "Cocos (Keeling) Islands",
+      "cad": 4218,
+      "share": 4.4185173236530587e-07
+    },
+    {
+      "code": "HN",
+      "country": "Honduras",
+      "cad": 3801,
+      "share": 3.9816937760088373e-07
+    },
+    {
+      "code": "MM",
+      "country": "Myanmar",
+      "cad": 3749,
+      "share": 3.9272217748637547e-07
+    },
+    {
+      "code": "DJ",
+      "country": "Djibouti",
+      "cad": 3514,
+      "share": 3.681050231227323e-07
+    },
+    {
+      "code": "BY",
+      "country": "Belarus",
+      "cad": 3095,
+      "share": 3.242131606615983e-07
+    },
+    {
+      "code": "EG",
+      "country": "Egypt",
+      "cad": 2918,
+      "share": 3.05671729502599e-07
+    },
+    {
+      "code": "SD",
+      "country": "Sudan",
+      "cad": 2723,
+      "share": 2.8524472907319294e-07
+    },
+    {
+      "code": "CM",
+      "country": "Cameroon",
+      "cad": 2353,
+      "share": 2.464858051814995e-07
+    },
+    {
+      "code": "SV",
+      "country": "El Salvador",
+      "cad": 2147,
+      "share": 2.249065124201782e-07
+    },
+    {
+      "code": "ZW",
+      "country": "Zimbabwe",
+      "cad": 1657,
+      "share": 1.735771267257733e-07
+    },
+    {
+      "code": "ET",
+      "country": "Ethiopia",
+      "cad": 1617,
+      "share": 1.6938697279153618e-07
+    },
+    {
+      "code": "EC",
+      "country": "Ecuador",
+      "cad": 1521,
+      "share": 1.5933060334936705e-07
+    },
+    {
+      "code": "KN",
+      "country": "Saint Kitts and Nevis",
+      "cad": 1343,
+      "share": 1.406844183420118e-07
+    },
+    {
+      "code": "KY",
+      "country": "Cayman Islands",
+      "cad": 1343,
+      "share": 1.406844183420118e-07
+    },
+    {
+      "code": "GM",
+      "country": "Gambia",
+      "cad": 1304,
+      "share": 1.365990182561306e-07
+    },
+    {
+      "code": "KI",
+      "country": "Kiribati",
+      "cad": 1232,
+      "share": 1.2905674117450374e-07
+    },
+    {
+      "code": "GW",
+      "country": "Guinea-Bissau",
+      "cad": 1116,
+      "share": 1.1690529476521606e-07
+    },
+    {
+      "code": "TD",
+      "country": "Chad",
+      "cad": 972,
+      "share": 1.0182074060196238e-07
+    },
+    {
+      "code": "JM",
+      "country": "Jamaica",
+      "cad": 963,
+      "share": 1.0087795596675902e-07
+    },
+    {
+      "code": "NA",
+      "country": "Namibia",
+      "cad": 963,
+      "share": 1.0087795596675902e-07
+    },
+    {
+      "code": "BF",
+      "country": "Burkina Faso",
+      "cad": 893,
+      "share": 9.354518658184404e-08
+    },
+    {
+      "code": "JO",
+      "country": "Jordan",
+      "cad": 721,
+      "share": 7.552752466462436e-08
+    },
+    {
+      "code": "GN",
+      "country": "Guinea",
+      "cad": 713,
+      "share": 7.468949387777692e-08
+    },
+    {
+      "code": "PG",
+      "country": "Papua New Guinea",
+      "cad": 671,
+      "share": 7.028983224682793e-08
+    },
+    {
+      "code": "NP",
+      "country": "Nepal",
+      "cad": 556,
+      "share": 5.8243139685896174e-08
+    },
+    {
+      "code": "BS",
+      "country": "Bahamas",
+      "cad": 500,
+      "share": 5.2376924177964185e-08
+    },
+    {
+      "code": "SH",
+      "country": "Saint Helena, Ascension and Tristan da Cunha",
+      "cad": 291,
+      "share": 3.0483369871575155e-08
+    },
+    {
+      "code": "AS",
+      "country": "American Samoa",
+      "cad": 226,
+      "share": 2.367436972843981e-08
+    },
+    {
+      "code": "SR",
+      "country": "Suriname",
+      "cad": 225,
+      "share": 2.3569615880083883e-08
+    },
+    {
+      "code": "QA",
+      "country": "Qatar",
+      "cad": 204,
+      "share": 2.1369785064609387e-08
+    },
+    {
+      "code": "GL",
+      "country": "Greenland",
+      "cad": 177,
+      "share": 1.8541431158999323e-08
+    },
+    {
+      "code": "BZ",
+      "country": "Belize",
+      "cad": 169,
+      "share": 1.7703400372151894e-08
+    },
+    {
+      "code": "TZ",
+      "country": "Tanzania, United Republic of",
+      "cad": 161,
+      "share": 1.686536958530447e-08
+    },
+    {
+      "code": "GA",
+      "country": "Gabon",
+      "cad": 107,
+      "share": 1.1208661774084336e-08
+    },
+    {
+      "code": "CG",
+      "country": "Congo, Republic of the",
+      "cad": 97,
+      "share": 1.0161123290525052e-08
+    },
+    {
+      "code": "VC",
+      "country": "Saint Vincent and the Grenadines",
+      "cad": 71,
+      "share": 7.437523233270914e-09
+    },
+    {
+      "code": "GD",
+      "country": "Grenada",
+      "cad": 68,
+      "share": 7.123261688203129e-09
+    },
+    {
+      "code": "LA",
+      "country": "Laos",
+      "cad": 67,
+      "share": 7.018507839847201e-09
+    },
+    {
+      "code": "CI",
+      "country": "C\u00f4te d'Ivoire",
+      "cad": 56,
+      "share": 5.866215507931989e-09
+    },
+    {
+      "code": "OM",
+      "country": "Oman",
+      "cad": 52,
+      "share": 5.447200114508276e-09
+    },
+    {
+      "code": "CF",
+      "country": "Central African Republic",
+      "cad": 48,
+      "share": 5.028184721084561e-09
+    },
+    {
+      "code": "CD",
+      "country": "Congo, Democratic Republic of the",
+      "cad": 45,
+      "share": 4.713923176016777e-09
+    },
+    {
+      "code": "ZM",
+      "country": "Zambia",
+      "cad": 40,
+      "share": 4.190153934237135e-09
+    },
+    {
+      "code": "KW",
+      "country": "Kuwait",
+      "cad": 37,
+      "share": 3.875892389169349e-09
+    },
+    {
+      "code": "SO",
+      "country": "Somalia",
+      "cad": 28,
+      "share": 2.9331077539659945e-09
+    },
+    {
+      "code": "BN",
+      "country": "Brunei Darussalam",
+      "cad": 27,
+      "share": 2.828353905610066e-09
+    },
+    {
+      "code": "CV",
+      "country": "Cabo Verde",
+      "cad": 25,
+      "share": 2.6188462088982093e-09
+    },
+    {
+      "code": "LC",
+      "country": "Saint Lucia",
+      "cad": 20,
+      "share": 2.0950769671185673e-09
+    },
+    {
+      "code": "LB",
+      "country": "Lebanon",
+      "cad": 14,
+      "share": 1.4665538769829973e-09
+    },
+    {
+      "code": "MW",
+      "country": "Malawi",
+      "cad": 14,
+      "share": 1.4665538769829973e-09
+    },
+    {
+      "code": "MG",
+      "country": "Madagascar",
+      "cad": 6,
+      "share": 6.285230901355702e-10
+    },
+    {
+      "code": "UG",
+      "country": "Uganda",
+      "cad": 3,
+      "share": 3.142615450677851e-10
+    },
+    {
+      "code": "NR",
+      "country": "Naoero",
+      "cad": 1,
+      "share": 1.0475384835592837e-10
+    },
+    {
+      "code": "UZ",
+      "country": "Uzbekistan",
+      "cad": 1,
+      "share": 1.0475384835592837e-10
+    }
+  ],
+  "records": [
+    {
+      "hs6": "901890",
+      "name": "Other medical, surgical, dental or veterinary instruments",
+      "group": "medical",
+      "total_cad": 2235389512,
+      "canadian_origin_cad": 13121082,
+      "foreign_cad": 2222268430,
+      "us_cad": 871395726,
+      "us_share": 0.3921199231543779,
+      "top_origin": "United States",
+      "top_origin_share": 0.3921199231543779,
+      "top3_share": 0.6748267998389376,
+      "hhi": 2163.2791422760383,
+      "n_origins_ge1pct": 13,
+      "non_us_1": "Mexico",
+      "non_us_1_share": 0.22826429568636764
+    },
+    {
+      "hs6": "382219",
+      "name": "Diagnostic and laboratory reagents",
+      "group": "mixed",
+      "total_cad": 991968048,
+      "canadian_origin_cad": 18360916,
+      "foreign_cad": 973607132,
+      "us_cad": 580569994,
+      "us_share": 0.5963082797137932,
+      "top_origin": "United States",
+      "top_origin_share": 0.5963082797137932,
+      "top3_share": 0.762500218620009,
+      "hhi": 3748.422492669915,
+      "n_origins_ge1pct": 10,
+      "non_us_1": "Japan",
+      "non_us_1_share": 0.089636605086003
+    },
+    {
+      "hs6": "901819",
+      "name": "Other electro-diagnostic apparatus",
+      "group": "medical",
+      "total_cad": 1067458738,
+      "canadian_origin_cad": 8464508,
+      "foreign_cad": 1058994230,
+      "us_cad": 542059314,
+      "us_share": 0.5118623866345334,
+      "top_origin": "United States",
+      "top_origin_share": 0.5118623866345334,
+      "top3_share": 0.7505631867323772,
+      "hhi": 3032.4586435171514,
+      "n_origins_ge1pct": 8,
+      "non_us_1": "Ireland",
+      "non_us_1_share": 0.1640093525344326
+    },
+    {
+      "hs6": "902139",
+      "name": "Other artificial body parts",
+      "group": "medical",
+      "total_cad": 617218252,
+      "canadian_origin_cad": 374599,
+      "foreign_cad": 616843653,
+      "us_cad": 315627072,
+      "us_share": 0.5116808294370178,
+      "top_origin": "United States",
+      "top_origin_share": 0.5116808294370178,
+      "top3_share": 0.7648801129838325,
+      "hhi": 3043.5409087649696,
+      "n_origins_ge1pct": 9,
+      "non_us_1": "Ireland",
+      "non_us_1_share": 0.14570561853539896
+    },
+    {
+      "hs6": "901839",
+      "name": "Catheters, cannulae and similar instruments",
+      "group": "medical",
+      "total_cad": 804723445,
+      "canadian_origin_cad": 4440410,
+      "foreign_cad": 800283035,
+      "us_cad": 294481121,
+      "us_share": 0.367971215333835,
+      "top_origin": "United States",
+      "top_origin_share": 0.367971215333835,
+      "top3_share": 0.7327123871868657,
+      "hhi": 2292.162115334421,
+      "n_origins_ge1pct": 12,
+      "non_us_1": "Mexico",
+      "non_us_1_share": 0.2834570546656659
+    },
+    {
+      "hs6": "902110",
+      "name": "Orthopaedic or fracture appliances",
+      "group": "medical",
+      "total_cad": 488112085,
+      "canadian_origin_cad": 405975,
+      "foreign_cad": 487706110,
+      "us_cad": 165822867,
+      "us_share": 0.3400057198381214,
+      "top_origin": "United States",
+      "top_origin_share": 0.3400057198381214,
+      "top3_share": 0.7598955567729099,
+      "hhi": 2390.5778474160425,
+      "n_origins_ge1pct": 9,
+      "non_us_1": "Mexico",
+      "non_us_1_share": 0.3287791801501113
+    },
+    {
+      "hs6": "902190",
+      "name": "Other appliances worn, carried or implanted",
+      "group": "medical",
+      "total_cad": 378822028,
+      "canadian_origin_cad": 25219,
+      "foreign_cad": 378796809,
+      "us_cad": 157327919,
+      "us_share": 0.4153359143001651,
+      "top_origin": "United States",
+      "top_origin_share": 0.4153359143001651,
+      "top3_share": 0.7319995744737121,
+      "hhi": 2364.7882145793074,
+      "n_origins_ge1pct": 8,
+      "non_us_1": "China",
+      "non_us_1_share": 0.17936438054841164
+    },
+    {
+      "hs6": "902131",
+      "name": "Artificial joints",
+      "group": "medical",
+      "total_cad": 350576538,
+      "canadian_origin_cad": 1517,
+      "foreign_cad": 350575021,
+      "us_cad": 147843626,
+      "us_share": 0.42171751306833694,
+      "top_origin": "United States",
+      "top_origin_share": 0.42171751306833694,
+      "top3_share": 0.8253573291520961,
+      "hhi": 3003.8621529324328,
+      "n_origins_ge1pct": 7,
+      "non_us_1": "Ireland",
+      "non_us_1_share": 0.3320079955154592
+    },
+    {
+      "hs6": "901831",
+      "name": "Syringes, with or without needles",
+      "group": "medical",
+      "total_cad": 215790593,
+      "canadian_origin_cad": 45871,
+      "foreign_cad": 215744722,
+      "us_cad": 142508077,
+      "us_share": 0.6605402703663824,
+      "top_origin": "United States",
+      "top_origin_share": 0.6605402703663824,
+      "top3_share": 0.7742598078482773,
+      "hhi": 4488.048327619109,
+      "n_origins_ge1pct": 9,
+      "non_us_1": "Switzerland",
+      "non_us_1_share": 0.06186739066552924
+    },
+    {
+      "hs6": "902000",
+      "name": "Other breathing appliances and gas masks",
+      "group": "mixed",
+      "total_cad": 155989049,
+      "canadian_origin_cad": 3744333,
+      "foreign_cad": 152244716,
+      "us_cad": 132773707,
+      "us_share": 0.8721071606846441,
+      "top_origin": "United States",
+      "top_origin_share": 0.8721071606846441,
+      "top3_share": 0.9092362719504827,
+      "hhi": 7620.385224630684,
+      "n_origins_ge1pct": 5,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.019749361941730707
+    },
+    {
+      "hs6": "901849",
+      "name": "Other dental instruments",
+      "group": "medical",
+      "total_cad": 263904319,
+      "canadian_origin_cad": 769660,
+      "foreign_cad": 263134659,
+      "us_cad": 119897975,
+      "us_share": 0.4556525372052946,
+      "top_origin": "United States",
+      "top_origin_share": 0.4556525372052946,
+      "top3_share": 0.6966720336145457,
+      "hhi": 2480.816898910852,
+      "n_origins_ge1pct": 9,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.1410586850894469
+    },
+    {
+      "hs6": "901920",
+      "name": "Ozone, oxygen or aerosol therapy; artificial respiration apparatus",
+      "group": "medical",
+      "total_cad": 348912850,
+      "canadian_origin_cad": 249061,
+      "foreign_cad": 348663789,
+      "us_cad": 117569954,
+      "us_share": 0.33720150388201053,
+      "top_origin": "United States",
+      "top_origin_share": 0.33720150388201053,
+      "top3_share": 0.7848669338013762,
+      "hhi": 2248.0729730002054,
+      "n_origins_ge1pct": 11,
+      "non_us_1": "Australia",
+      "non_us_1_share": 0.2679530623697777
+    },
+    {
+      "hs6": "901832",
+      "name": "Tubular metal needles and suture needles",
+      "group": "medical",
+      "total_cad": 136868365,
+      "canadian_origin_cad": 679,
+      "foreign_cad": 136867686,
+      "us_cad": 68027478,
+      "us_share": 0.4970309646354363,
+      "top_origin": "United States",
+      "top_origin_share": 0.4970309646354363,
+      "top3_share": 0.6995839982273098,
+      "hhi": 2775.7054308114616,
+      "n_origins_ge1pct": 13,
+      "non_us_1": "Ireland",
+      "non_us_1_share": 0.13382942705701914
+    },
+    {
+      "hs6": "901910",
+      "name": "Massage and mechano-therapy apparatus",
+      "group": "mixed",
+      "total_cad": 215171683,
+      "canadian_origin_cad": 144625,
+      "foreign_cad": 215027058,
+      "us_cad": 61950171,
+      "us_share": 0.2881040720000922,
+      "top_origin": "China",
+      "top_origin_share": 0.5117795872926839,
+      "top3_share": 0.8685931563087284,
+      "hhi": 3530.6983392442394,
+      "n_origins_ge1pct": 6,
+      "non_us_1": "China",
+      "non_us_1_share": 0.5117795872926839
+    },
+    {
+      "hs6": "902300",
+      "name": "Demonstration instruments (instructional)",
+      "group": "mixed",
+      "total_cad": 95289392,
+      "canadian_origin_cad": 881830,
+      "foreign_cad": 94407562,
+      "us_cad": 53679027,
+      "us_share": 0.5685882133043537,
+      "top_origin": "United States",
+      "top_origin_share": 0.5685882133043537,
+      "top3_share": 0.7345223468433598,
+      "hhi": 3449.629517491289,
+      "n_origins_ge1pct": 10,
+      "non_us_1": "China",
+      "non_us_1_share": 0.11031135408411458
+    },
+    {
+      "hs6": "901850",
+      "name": "Other ophthalmic instruments",
+      "group": "medical",
+      "total_cad": 138916048,
+      "canadian_origin_cad": 1747,
+      "foreign_cad": 138914301,
+      "us_cad": 49529607,
+      "us_share": 0.35654793382288263,
+      "top_origin": "United States",
+      "top_origin_share": 0.35654793382288263,
+      "top3_share": 0.6572184889732843,
+      "hhi": 1892.617174532544,
+      "n_origins_ge1pct": 13,
+      "non_us_1": "Japan",
+      "non_us_1_share": 0.19127826155206296
+    },
+    {
+      "hs6": "902290",
+      "name": "X-ray and radiation apparatus parts",
+      "group": "mixed",
+      "total_cad": 110468062,
+      "canadian_origin_cad": 2579096,
+      "foreign_cad": 107888966,
+      "us_cad": 44274318,
+      "us_share": 0.41036928651258,
+      "top_origin": "United States",
+      "top_origin_share": 0.41036928651258,
+      "top3_share": 0.6284158196492494,
+      "hhi": 2064.436602932885,
+      "n_origins_ge1pct": 13,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.11605484290209993
+    },
+    {
+      "hs6": "902219",
+      "name": "X-ray apparatus, other uses",
+      "group": "mixed",
+      "total_cad": 70900178,
+      "canadian_origin_cad": 3000,
+      "foreign_cad": 70897178,
+      "us_cad": 43267433,
+      "us_share": 0.6102842767592245,
+      "top_origin": "United States",
+      "top_origin_share": 0.6102842767592245,
+      "top3_share": 0.8199419305518761,
+      "hhi": 4059.524003613948,
+      "n_origins_ge1pct": 9,
+      "non_us_1": "United Kingdom",
+      "non_us_1_share": 0.16040462146462303
+    },
+    {
+      "hs6": "902129",
+      "name": "Other dental fittings",
+      "group": "medical",
+      "total_cad": 78775413,
+      "canadian_origin_cad": 53922,
+      "foreign_cad": 78721491,
+      "us_cad": 35813578,
+      "us_share": 0.45494029070155695,
+      "top_origin": "United States",
+      "top_origin_share": 0.45494029070155695,
+      "top3_share": 0.8474644744724157,
+      "hhi": 3129.4907430174285,
+      "n_origins_ge1pct": 7,
+      "non_us_1": "Switzerland",
+      "non_us_1_share": 0.3095019884722458
+    },
+    {
+      "hs6": "901812",
+      "name": "Ultrasonic scanning apparatus",
+      "group": "medical",
+      "total_cad": 80189331,
+      "canadian_origin_cad": 423281,
+      "foreign_cad": 79766050,
+      "us_cad": 35673424,
+      "us_share": 0.44722565552637994,
+      "top_origin": "United States",
+      "top_origin_share": 0.44722565552637994,
+      "top3_share": 0.7080244164027177,
+      "hhi": 2500.360210639299,
+      "n_origins_ge1pct": 10,
+      "non_us_1": "Japan",
+      "non_us_1_share": 0.16391843397034203
+    },
+    {
+      "hs6": "902214",
+      "name": "Other X-ray apparatus, medical, surgical or veterinary",
+      "group": "medical",
+      "total_cad": 63073640,
+      "canadian_origin_cad": 72552,
+      "foreign_cad": 63001088,
+      "us_cad": 31579805,
+      "us_share": 0.5012580893841071,
+      "top_origin": "United States",
+      "top_origin_share": 0.5012580893841071,
+      "top3_share": 0.6846820645383139,
+      "hhi": 2826.144946796633,
+      "n_origins_ge1pct": 11,
+      "non_us_1": "France",
+      "non_us_1_share": 0.09872339030081512
+    },
+    {
+      "hs6": "902730",
+      "name": "Spectrometers and spectrophotometers (optical)",
+      "group": "mixed",
+      "total_cad": 71256746,
+      "canadian_origin_cad": 462372,
+      "foreign_cad": 70794374,
+      "us_cad": 28177381,
+      "us_share": 0.39801723509837095,
+      "top_origin": "United States",
+      "top_origin_share": 0.39801723509837095,
+      "top3_share": 0.6698372528867902,
+      "hhi": 2108.3515629191174,
+      "n_origins_ge1pct": 13,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.17773208927590772
+    },
+    {
+      "hs6": "902212",
+      "name": "Computed tomography apparatus",
+      "group": "medical",
+      "total_cad": 54440665,
+      "canadian_origin_cad": 0,
+      "foreign_cad": 54440665,
+      "us_cad": 27205089,
+      "us_share": 0.4997199979096508,
+      "top_origin": "United States",
+      "top_origin_share": 0.4997199979096508,
+      "top3_share": 0.7941399687163998,
+      "hhi": 3074.1911040766486,
+      "n_origins_ge1pct": 8,
+      "non_us_1": "Japan",
+      "non_us_1_share": 0.19059772690138888
+    },
+    {
+      "hs6": "901813",
+      "name": "Magnetic resonance imaging apparatus",
+      "group": "medical",
+      "total_cad": 68086273,
+      "canadian_origin_cad": 296472,
+      "foreign_cad": 67789801,
+      "us_cad": 17066618,
+      "us_share": 0.2517579008677131,
+      "top_origin": "Germany",
+      "top_origin_share": 0.6657202165263769,
+      "top3_share": 0.9520261167310404,
+      "hhi": 5086.272457356043,
+      "n_origins_ge1pct": 4,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.6657202165263769
+    },
+    {
+      "hs6": "902230",
+      "name": "X-ray tubes",
+      "group": "mixed",
+      "total_cad": 34686962,
+      "canadian_origin_cad": 18693,
+      "foreign_cad": 34668269,
+      "us_cad": 14099407,
+      "us_share": 0.4066948655555892,
+      "top_origin": "United States",
+      "top_origin_share": 0.4066948655555892,
+      "top3_share": 0.804580090226022,
+      "hhi": 2782.7991144921857,
+      "n_origins_ge1pct": 9,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.3163375996649847
+    },
+    {
+      "hs6": "901811",
+      "name": "Electro-cardiographs",
+      "group": "medical",
+      "total_cad": 35700718,
+      "canadian_origin_cad": 9933687,
+      "foreign_cad": 25767031,
+      "us_cad": 13411343,
+      "us_share": 0.5204846068606042,
+      "top_origin": "United States",
+      "top_origin_share": 0.5204846068606042,
+      "top3_share": 0.7145431695254296,
+      "hhi": 3027.5040639559397,
+      "n_origins_ge1pct": 11,
+      "non_us_1": "Singapore",
+      "non_us_1_share": 0.10523870600380773
+    },
+    {
+      "hs6": "902121",
+      "name": "Artificial teeth",
+      "group": "medical",
+      "total_cad": 25618289,
+      "canadian_origin_cad": 46759,
+      "foreign_cad": 25571530,
+      "us_cad": 8867769,
+      "us_share": 0.34678288706229154,
+      "top_origin": "United States",
+      "top_origin_share": 0.34678288706229154,
+      "top3_share": 0.6415829635536083,
+      "hhi": 1876.3604043487758,
+      "n_origins_ge1pct": 10,
+      "non_us_1": "Italy",
+      "non_us_1_share": 0.16440572777616358
+    },
+    {
+      "hs6": "901820",
+      "name": "Ultraviolet or infrared apparatus",
+      "group": "medical",
+      "total_cad": 13074397,
+      "canadian_origin_cad": 160705,
+      "foreign_cad": 12913692,
+      "us_cad": 6671688,
+      "us_share": 0.5166367604245169,
+      "top_origin": "United States",
+      "top_origin_share": 0.5166367604245169,
+      "top3_share": 0.7851181521132764,
+      "hhi": 3201.6950817354214,
+      "n_origins_ge1pct": 7,
+      "non_us_1": "Italy",
+      "non_us_1_share": 0.19369425877587912
+    },
+    {
+      "hs6": "902140",
+      "name": "Hearing aids",
+      "group": "medical",
+      "total_cad": 230018271,
+      "canadian_origin_cad": 14506,
+      "foreign_cad": 230003765,
+      "us_cad": 6585525,
+      "us_share": 0.028632248693842035,
+      "top_origin": "Denmark",
+      "top_origin_share": 0.4033911097063998,
+      "top3_share": 0.8218304687316749,
+      "hhi": 2756.187881740157,
+      "n_origins_ge1pct": 9,
+      "non_us_1": "Denmark",
+      "non_us_1_share": 0.4033911097063998
+    },
+    {
+      "hs6": "902150",
+      "name": "Pacemakers",
+      "group": "medical",
+      "total_cad": 86324236,
+      "canadian_origin_cad": 1682,
+      "foreign_cad": 86322554,
+      "us_cad": 4539387,
+      "us_share": 0.052586337980685786,
+      "top_origin": "Switzerland",
+      "top_origin_share": 0.39905261607528436,
+      "top3_share": 0.8197669869684348,
+      "hhi": 2702.6370167209534,
+      "n_origins_ge1pct": 6,
+      "non_us_1": "Switzerland",
+      "non_us_1_share": 0.39905261607528436
+    },
+    {
+      "hs6": "901841",
+      "name": "Dental drill engines",
+      "group": "medical",
+      "total_cad": 17806155,
+      "canadian_origin_cad": 4114,
+      "foreign_cad": 17802041,
+      "us_cad": 3823729,
+      "us_share": 0.21479160732187955,
+      "top_origin": "United States",
+      "top_origin_share": 0.21479160732187955,
+      "top3_share": 0.558942483055735,
+      "hhi": 1608.015604627143,
+      "n_origins_ge1pct": 7,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.18535048874452092
+    },
+    {
+      "hs6": "901814",
+      "name": "Scintigraphic apparatus",
+      "group": "medical",
+      "total_cad": 8486486,
+      "canadian_origin_cad": 0,
+      "foreign_cad": 8486486,
+      "us_cad": 3805840,
+      "us_share": 0.44845887921101857,
+      "top_origin": "Israel",
+      "top_origin_share": 0.49086901221542106,
+      "top3_share": 0.9597569594765136,
+      "hhi": 4428.448765003257,
+      "n_origins_ge1pct": 5,
+      "non_us_1": "Israel",
+      "non_us_1_share": 0.49086901221542106
+    },
+    {
+      "hs6": "902229",
+      "name": "Alpha, beta or gamma apparatus, other uses",
+      "group": "mixed",
+      "total_cad": 37951911,
+      "canadian_origin_cad": 0,
+      "foreign_cad": 37951911,
+      "us_cad": 3194871,
+      "us_share": 0.08418208506022266,
+      "top_origin": "Mexico",
+      "top_origin_share": 0.8511752939133947,
+      "top3_share": 0.9855429941327591,
+      "hhi": 7342.198772801296,
+      "n_origins_ge1pct": 4,
+      "non_us_1": "Mexico",
+      "non_us_1_share": 0.8511752939133947
+    },
+    {
+      "hs6": "902221",
+      "name": "Alpha, beta or gamma apparatus, medical",
+      "group": "medical",
+      "total_cad": 2268575,
+      "canadian_origin_cad": 0,
+      "foreign_cad": 2268575,
+      "us_cad": 1810366,
+      "us_share": 0.7980190207509119,
+      "top_origin": "United States",
+      "top_origin_share": 0.7980190207509119,
+      "top3_share": 0.9706110664183463,
+      "hhi": 6523.445557082402,
+      "n_origins_ge1pct": 4,
+      "non_us_1": "Japan",
+      "non_us_1_share": 0.09737742856198274
+    },
+    {
+      "hs6": "902213",
+      "name": "Other X-ray apparatus, dental",
+      "group": "medical",
+      "total_cad": 17054298,
+      "canadian_origin_cad": 11,
+      "foreign_cad": 17054287,
+      "us_cad": 1517146,
+      "us_share": 0.08895980230659892,
+      "top_origin": "Germany",
+      "top_origin_share": 0.3096648367650902,
+      "top3_share": 0.6883903149982171,
+      "hhi": 1923.3422419096541,
+      "n_origins_ge1pct": 8,
+      "non_us_1": "Germany",
+      "non_us_1_share": 0.3096648367650902
+    }
+  ],
+  "source_sha256": "e01869e5d3ec41a817101b4eb95ca9875df2a586ae76dd1350705422e1026269",
+  "denominator": "Foreign-origin customs value excludes Canadian-origin import lines; not domestic market supply."
+}
