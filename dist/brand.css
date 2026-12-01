@@ -497,3 +497,9 @@ footer span:first-child {
   .trade-dashboard .method { gap: 24px; }
   .trade-dashboard .category { font-size: 13px; }
 }
+
+/* Match the Canada charts' actual series colours. */
+.trade-year-legend { display: inline-flex; align-items: center; gap: .4em; white-space: nowrap; }
+.trade-year-swatch { display: inline-block; width: .9em; height: .9em; flex: none; border-radius: 2px; }
+.trade-year-swatch.year-2025 { background: #246b70; }
+.trade-year-swatch.year-2026 { background: #b6422b; }
