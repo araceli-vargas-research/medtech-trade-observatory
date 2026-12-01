@@ -1,0 +1,16 @@
+{
+  "revised": "2026-12-01",
+  "activeModel": "us-mc-model.js",
+  "activeMethods": "cost-methodology.md",
+  "ontario": "Qualitative supplier-policy trade-offs, no numeric cost simulation.",
+  "retiredModels": [
+    "ontario-mc-model.js",
+    "cost-model.js"
+  ],
+  "retiredDataPrefixes": [
+    "ontario-mc-",
+    "cost-inputs",
+    "cost-scenarios-default"
+  ],
+  "note": "Archived files preserve earlier experiments and are not current dashboard results."
+}

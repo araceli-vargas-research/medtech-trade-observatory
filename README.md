@@ -55,3 +55,12 @@ The production assets now include the CCC version of work 2: monthly and Canada 
 The historical Canadian procurement page remains at canada.html. Its canada.js is preserved; the added trade charts use canada-trade-charts.js. The homepage navigation links both views.
 
 Checks: node scripts/test_canada_model.js; node scripts/test_cost_model.cjs; node scripts/test_ontario_mc.cjs; python3 scripts/test_ontario_origins.py. Reproducible builders are in scripts; policy-check snapshots are outside dist under research/ontario-monte-carlo. More implementation notes: research/work2-implementation-notes.md. Deploy the existing Worker with wrangler deploy using wrangler.jsonc.
+
+
+## Revised active analysis: U.S. continued Canadian purchases
+
+The previous Ontario numerical cost simulation and two-category deterministic presentation are retired from the active page. Ontario now explains possible supplier-policy trade-offs qualitatively. Canadian conditional healthcare remission is cited without asserting a blanket future pledge.
+
+The active U.S. Monte Carlo uses all five categories by default (optional main-two scope), 2025 observed values, fixed additional 50% duty, fixed 90% U.S. border pass-through and no switching away from Canadian purchases. Only an explicit common triangular basket-value factor is sampled. The exact full-coverage all-five increment is US$460,900,346.40; it is not a patient bill, observed duty collection or a clinical-only total. Default simulated percentiles reflect assumed nominal basket variation, not calibrated probabilities.
+
+Run python3 scripts/build_us_mc_inputs.py and node scripts/test_us_mc.cjs --write-default. Current documentation: dist/data/cost-methodology.md and us-mc-sources.json. analysis-status.json distinguishes retired archives.

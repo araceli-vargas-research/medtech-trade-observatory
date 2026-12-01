@@ -40,7 +40,7 @@
     "90273080": null,
     "38229000": null
   },
-  "duty_estimates": "No observed duty collections presented. Separate 2027 conditional importer-cost sensitivity scenarios added 2026-12-01; they are not collected-duty forecasts.",
+  "duty_estimates": "No observed duty collections. Active U.S. continued-purchasing sensitivity model covers selected Canadian-origin imports at fixed 90% pass-through; no Ontario cost model.",
   "october_30_addition_shown_bold_on_cbp_list": {
     "38221900": true,
     "90189060": true,
@@ -51,5 +51,6 @@
   },
   "cbp_list": "Section 338 Canada Modified HTS LIST 10.25.2026.pdf; new classifications in bold; checked 2026-11-26 by font in the PDF",
   "scenario_methodology": "cost-methodology.md",
-  "scenario_policy_checked": "2026-12-01"
+  "scenario_policy_checked": "2026-12-01",
+  "active_model": "us-mc-model.js"
 }

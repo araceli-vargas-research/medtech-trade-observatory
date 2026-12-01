@@ -1,0 +1,9 @@
+from pathlib import Path
+import json,hashlib
+root=Path(__file__).resolve().parents[1];data=root/'dist/data';d=json.loads((data/'imports.json').read_text());policy=json.loads((data/'tariff-policy.json').read_text());labels={'38221900':'Diagnostic & laboratory reagents','90189060':'Electrosurgical instruments, parts & accessories','90230000':'Demonstration apparatus & models','90273080':'Nonelectrical optical spectrometers','38229000':'Certified reference materials'};tier={c:t for t,cs in policy['scope_tiers'].items() for c in cs};categories=[]
+for c,name in labels.items():
+ vals={p:sum(r['value'] for r in d['records'] if r['country']=='Canada' and r['code']==c and r['period']==p) for p in ['2025','2025-ytd','2026-ytd']};assert vals['2025-ytd']>0
+ categories.append(dict(code=c,name=name,tier=tier[c],annual2025=vals['2025'],ytd2025=vals['2025-ytd'],ytd2026=vals['2026-ytd']))
+x=dict(prepared='2026-12-01',direction='Canadian-origin goods entering the United States',currency='USD',horizon='2027 annual scenario',tradeRetrieved=d['retrieved'],tradeCutoff='2026-09-30',additionalRate=.5,passThrough=.9,effective='2026-10-30',categories=categories,sourceFileSha256=hashlib.sha256((data/'imports.json').read_bytes()).hexdigest(),defaults=dict(scope='all-five',baseline='2025',coverage=1,valueSpread=.1,trials=10000,seed=20261201),interpretation='Continued purchasing from Canada; no switching or supplier elimination. Basket-value uncertainty is illustrative, not a fitted probability distribution.')
+(data/'us-mc-inputs.json').write_text(json.dumps(x,indent=2)+'\n');(data/'us-mc-inputs.js').write_text('window.US_MC_INPUTS = '+json.dumps(x)+';\n')
+print('All-five 2025 reference',sum(c['annual2025'] for c in categories),'Exact fixed-basket increment',sum(c['annual2025'] for c in categories)*.5*.9)

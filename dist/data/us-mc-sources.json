@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cbp",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931",
+    "checked": "2026-12-01",
+    "use": "50% additional U.S. duty and revised coverage",
+    "limitation": "Not a measure of effective entry coverage"
+  },
+  {
+    "id": "fed",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/",
+    "checked": "2026-12-01",
+    "use": "90% U.S. border pass-through benchmark",
+    "limitation": "Not a medical-category or patient-price coefficient"
+  },
+  {
+    "id": "dataweb",
+    "url": "https://dataweb.usitc.gov/trade/search/Import/HTS",
+    "checked": "2026-12-01",
+    "use": "Stored Canada-origin U.S. customs values",
+    "limitation": "Retrieved November 11; no new release downloaded"
+  },
+  {
+    "id": "relief",
+    "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-goods-us/tariff-relief-finder.html",
+    "checked": "2026-12-01",
+    "use": "Separate Canadian conditional healthcare remission",
+    "limitation": "Not a blanket future tariff exemption"
+  },
+  {
+    "id": "law",
+    "url": "https://laws-lois.justice.gc.ca/eng/Regulations/SOR-2025-122/FullText.html",
+    "checked": "2026-12-01",
+    "use": "Conditional healthcare relief; law current to November 12, amended November 9",
+    "limitation": "Entry conditions and eligibility apply"
+  },
+  {
+    "id": "ontario",
+    "url": "https://www.supplyontario.ca/wp-content/uploads/US-Procurement-Restriction-Policy-Guide-March-31-2026.pdf",
+    "checked": "2026-12-01",
+    "use": "Supplier eligibility and procurement context",
+    "limitation": "Does not identify suppliers in customs data"
+  }
+]

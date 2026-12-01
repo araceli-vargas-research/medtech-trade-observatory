@@ -1,0 +1,100 @@
+{
+  "options": {
+    "scope": "all-five",
+    "baseline": "2025",
+    "coverage": 1,
+    "valueSpread": 0.1,
+    "trials": 10000,
+    "seed": 20261201
+  },
+  "reference": 1024222992,
+  "fixedIncrement": 460900346.4,
+  "stats": {
+    "p05": 429115713.6638042,
+    "median": 460928895.68428856,
+    "p95": 492448203.9617865,
+    "mean": 460914102.3351223
+  },
+  "rows": [
+    {
+      "code": "38221900",
+      "name": "Diagnostic & laboratory reagents",
+      "tier": "main",
+      "annual2025": 436339877,
+      "ytd2025": 338148738,
+      "ytd2026": 331979418,
+      "reference": 436339877,
+      "fixedIncrement": 196352944.65,
+      "stats": {
+        "p05": 182812043.06223148,
+        "median": 196365107.22718507,
+        "p95": 209792975.18597087,
+        "mean": 196358804.95882565
+      }
+    },
+    {
+      "code": "90189060",
+      "name": "Electrosurgical instruments, parts & accessories",
+      "tier": "main",
+      "annual2025": 465990353,
+      "ytd2025": 412978372,
+      "ytd2026": 102412785,
+      "reference": 465990353,
+      "fixedIncrement": 209695658.85,
+      "stats": {
+        "p05": 195234616.338356,
+        "median": 209708647.90723404,
+        "p95": 224048975.8487758,
+        "mean": 209701917.38267645
+      }
+    },
+    {
+      "code": "90230000",
+      "name": "Demonstration apparatus & models",
+      "tier": "broader_sensitivity",
+      "annual2025": 96961637,
+      "ytd2025": 76159837,
+      "ytd2026": 60606453,
+      "reference": 96961637,
+      "fixedIncrement": 43632736.65,
+      "stats": {
+        "p05": 40623733.68324632,
+        "median": 43635439.367436945,
+        "p95": 46619324.470158644,
+        "mean": 43634038.90351133
+      }
+    },
+    {
+      "code": "90273080",
+      "name": "Nonelectrical optical spectrometers",
+      "tier": "broader_sensitivity",
+      "annual2025": 3759493,
+      "ytd2025": 2650526,
+      "ytd2026": 2928950,
+      "reference": 3759493,
+      "fixedIncrement": 1691771.85,
+      "stats": {
+        "p05": 1575103.7950816443,
+        "median": 1691876.642447813,
+        "p95": 1807570.8025668971,
+        "mean": 1691822.3422679948
+      }
+    },
+    {
+      "code": "38229000",
+      "name": "Certified reference materials",
+      "tier": "excluded_from_headline",
+      "annual2025": 21171632,
+      "ytd2025": 15189485,
+      "ytd2026": 14295930,
+      "reference": 21171632,
+      "fixedIncrement": 9527234.4,
+      "stats": {
+        "p05": 8870216.784888808,
+        "median": 9527824.539984692,
+        "p95": 10179357.65431429,
+        "mean": 9527518.747840736
+      }
+    }
+  ]
+}

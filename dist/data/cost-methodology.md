@@ -1,55 +1,74 @@
-# Medical trade cost scenarios
+# U.S. continued-Canadian-purchasing Monte Carlo
 
-Prepared 2026-12-01. Direction: Canadian-origin products entering the United States. Currency: nominal USD. Scenario horizon: January–December 2027, the next complete calendar year after preparation. Local review only.
+Revised December 1, 2026. This replaces the earlier active Ontario hypothetical cost-shock model and the two-category U.S. deterministic presentation. Archived models remain reproducible but are not the dashboard's current analysis.
 
-## What is modelled
+## Question and direction
 
-Only the two main-analysis categories are included: 38221900 diagnostic/laboratory reagents and 90189060 electrosurgical instruments, parts and accessories. Other dashboard categories remain outside this calculation. No Ontario procurement restriction or Canadian counter-tariff is applied. Canadian consumer costs cannot be inferred by applying a U.S. import tariff to Ontario imports.
+If U.S. buyers continue purchasing Canadian products in the displayed tariff categories, how much additional importer cost follows from a 50% additional U.S. tariff with 90% border pass-through?
 
-The output is incremental importer acquisition-cost pressure relative to a no-additional-tariff counterfactual with the same assumed trade basket. It is not total healthcare spending, collected duties, a patient invoice, a shortage forecast, lost GDP or a causal estimate of observed changes. Nonmedical uses within the codes remain included. Switching only reduces the modelled Canadian basket; replacement procurement, qualification, transport and switching costs are unknown and excluded, so a lower output need not imply lower total costs.
+Direction: Canadian-origin goods entering the United States. Currency: nominal USD. Annual scenario: 2027. No Ontario import tariff is assumed, and no Canadian suppliers or purchases are eliminated in this calculation. Continued purchasing is represented by applying no switching reduction to the reference basket. Comparable item quantities are unavailable for the full basket, so the model does not claim to hold measured physical quantities constant.
 
-## Data and freshness
+## Observed reference values
 
-- Existing USITC DataWeb imports-for-consumption customs values: retrieved November 11, 2026, annual 2025 and January–September 2025/2026. Input rows are reproduced in cost-inputs.json; SHA-256 identifies imports.json. Original country data are unchanged.
-- Main-category totals were reconciled against core-monthly.csv (monthly extract retrieved November 24); all three periods for both categories match exactly. Monthly missing lines are imputed zero in the original monthly dataset, as documented on the dashboard. There is no new imputation in this model.
-- Availability checked December 1: detailed September release November 4; detailed October scheduled December 8. Advance aggregate October indicators cannot replace product-level observations. DataWeb generally updates about three business days after Census.
-- A direct Census API refresh was attempted, but returned an HTML Missing Key response. No new trade download or revision check was completed. Retrieval dates have not been relabelled as December 1. No observed post-expansion trade or duty data are loaded.
+The existing USITC DataWeb export was retrieved November 11, 2026: imports for consumption, customs value, HTS8, Canada origin. Observations cover full-year 2025 and January–September 2025/2026. No new trade download was performed in this revision.
 
-## Baselines and formula
+| U.S. code | Category | Study tier | 2025 Canada value, USD | Fixed additional cost at 50% × 90%, USD |
+| --- | --- | --- | ---: | ---: |
+| 38221900 | Diagnostic and laboratory reagents | Main | 436,339,877 | 196,352,944.65 |
+| 90189060 | Electrosurgical instruments, parts and accessories | Main | 465,990,353 | 209,695,658.85 |
+| 90230000 | Demonstration apparatus and models | Broader sensitivity | 96,961,637 | 43,632,736.65 |
+| 90273080 | Nonelectrical optical spectrometers | Broader sensitivity | 3,759,493 | 1,691,771.85 |
+| 38229000 | Certified reference materials | Excluded from main headline | 21,171,632 | 9,527,234.40 |
+| All five | Descriptive basket, not the study main headline | Mixed tiers | 1,024,222,992 | 460,900,346.40 |
+| Two main only | Optional model scope | Main | 902,330,230 | 406,048,603.50 |
 
-For each category c, A is observed full-year 2025 value, Y25/Y26 are observed January–September values. The user chooses:
+Some categories include nonmedical goods. The all-five result is not the study's two-category headline or a clinically pure medtech total. Values and tier distinctions remain separate in the output.
 
-1. 2025 observed annual reference: B = A.
-2. 2026 pattern continued (default): B = A × Y26/Y25. This assumes every 2025 month scales by the matched 2026 year-to-date ratio, retaining 2025 seasonality. It is an annual reference for 2027, not observed full-year 2026 or an extrapolation of a causal tariff effect. The 2025 electrosurgical spike makes that category especially baseline-sensitive; comparing both reference settings is essential. Jan–Sep ratios are not compounded annually; another year's growth is not silently added.
+Users choose the observed 2025 basket (default) or an annual reference A_c × Y26_c / Y25_c, where A is annual 2025 value and Y are matched January–September values. The second option extrapolates a nominal value pattern, not measured full-year 2026, physical demand or a causal tariff effect. No additional year's decline is compounded. Other reference values are calculated for all five codes from the same dataset.
 
-Covered continuation value V = B × (1 + g) × (1 − s) × e.
-Additional importer cost C = V × t × p.
-Onward cost portion H = C × h.
+## Fixed-basket calculation
 
-Here g is an assumed nominal demand/value change (default 0%, range −50% to +50%), s the fraction switched out of the Canadian basket (default 0%), e the share subject to the additional duty after entry-specific treatment (default 100%), t the verified additional statutory rate (50%), p assumed border-cost pass-through, and h assumed share passed to subsequent buyers (default 50%). e/s/h range 0–100%. Defaults for entry coverage, switching and onward share are illustrative, not estimates. Importer cost and onward portion must not be added together.
+For category c, reference value B_c, assumed share paying the additional duty E, tariff t=0.50 and pass-through p=0.90:
 
-The simplified linear incidence approximation uses pre-tariff customs value, not retail spending. It does not model endogenous export prices, demand elasticity, correlations, exchange rates, inflation, markups, domestic substitution, general-equilibrium effects, policy expiry or tariff stacking. The 50% persists for all twelve scenario months, not for all of 2026. Other existing duties are excluded; entry eligibility should be checked with CBP.
+    Fixed additional importer cost = B_c × E × 0.50 × 0.90.
 
-## Evidence and scenario selection
+At full coverage, that is an extra US$45 for each US$100 of pre-tariff customs value. It is not a 45% increase in the final retail price, duty-inclusive landed spending, a hospital procedure bill or patient charge. Other duties, transport, distribution margins and indirect effects are excluded. The tariff is assumed to persist for the whole 2027 scenario year; it is not back-applied to all of 2026.
 
-| Source | Evidence reviewed | Role and limitation |
-| --- | --- | --- |
-| [New York Fed, October 6, 2026](https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/) | Reports about 90% border pass-through using observations through February 2026. | Informs the middle sensitivity setting; broad U.S. goods evidence, not an estimate for these Canadian medtech codes or hospital prices. |
-| [USITC, March 15, 2023](https://www.usitc.gov/press_room/news_release/2023/er0315_63679.htm) | Studies Section 232/301 tariffs across affected industries during 2018–2021; finds importers bore nearly all tariff cost. | Context for a full-pass-through stress case; different policy episode and product scope. |
-| [Kang, Meng, Russ and Waters, National Tax Journal, February 27, 2026](https://www.journals.uchicago.edu/doi/abs/10.1086/739621) | Public abstract reports 55.8% border pass-through for narrowly defined medical goods and discusses February–July 2025 duties. | Medical-specific lead, not used as a coefficient: full methods were not accessible, and the abstract does not establish comparability to our incidence parameter. NBER PDF request returned 403. No paywall bypass attempted. |
-| [CBP, October 29, 2026](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931) | Additional 50% rate, October 30 coverage revision, entry instructions and exceptions. | Statutory input; not a measured effective duty rate or proof all entries pay full duty. |
-| [Census release schedule](https://www.census.gov/foreign-trade/schedule.html), [USITC update timing](https://www.usitc.gov/faq/question/when_are_data_updated_each_month.htm) | Current release availability and update lag checked December 1. | Confirms observation cutoff, not revised values. |
+## What the Monte Carlo does
 
-Source summaries checked December 1, 2026. Links identify originals. Separate registry: cost-sources.json.
+The tariff, pass-through and switching remain fixed at 50%, 90% and zero, respectively. It draws only a common nominal basket-value factor D from a triangular distribution with minimum 1−w, mode 1 and maximum 1+w. The default illustrative spread is w=0.10; users may set 0–50%. The distribution is an assumption, not an estimated demand process. It combines unknown price, quantity and product-mix variation rather than identifying those components.
 
-Settings: lower 50%, research-informed benchmark 90%, full 100% border pass-through. The 50% lower setting is an illustrative sensitivity assumption, not a lower confidence bound. The 90% setting is a transferable research benchmark, not a medical-specific estimate. No probability distribution, median, confidence interval or Monte Carlo likelihood is asserted. Deterministic scenarios were chosen because category-specific incidence and onward-price evidence do not support calibrated probabilities.
+For draw b:
 
-## Consumer interpretation
+    C_c(b) = B_c × D(b) × E × 0.50 × 0.90.
+    Total(b) = sum of C_c(b) over the selected scope.
 
-The experiment shows how a trade cost could reach buyers. Hospitals and laboratories may absorb some costs, renegotiate or find alternatives; those responses are not observed here. The user-selected onward share illustrates a potential transmission channel, not a measured hospital rate. No conversion into insurance premiums, taxes, waiting times or out-of-pocket charges is supported. A $100 customs-value example is not a $100 retail device or medical procedure.
+One factor is applied to every category, imposing perfectly shared proportional basket-value variation. This transparent dependence assumption is not a fitted covariance model. There are 10,000 draws with Mulberry32 seed 20261201. Percentiles use linear interpolation at (N−1)q. Total percentiles are taken over joint totals. Because this is a common positive factor, category percentiles align proportionally; no independent-demand uncertainty is claimed.
 
-## Reproduce and update
+At w=0, every draw equals the exact fixed-basket result. At E=0, every draw has zero additional cost. The default all-five median is US$460,928,895.68, with 5th/95th percentiles US$429,115,713.66 and US$492,448,203.96. These are conditional simulated value-sensitivity results, not confidence intervals or calibrated forecasts. The exact fixed-basket increment remains US$460,900,346.40; the simulated median differs slightly due to finite draws.
 
-Run `node scripts/test_cost_model.cjs` from work 2 to check baseline reconciliation, boundary cases, scenario ordering, exports and trade direction. Browser inputs calculate locally using cost-model.js; Download scenarios exports six category/scenario rows with all assumptions. Default results are also in data/cost-scenarios-default.csv. The archived builder `scripts/build_cost_inputs.py` regenerates inputs from the existing imports.json and validates monthly totals; it never fetches new observations.
+## Policy and research sources
 
-Before updating: obtain a revised official DataWeb export, verify country/code/period/value definitions, recheck policy and exceptions, regenerate inputs and default CSV, update actual retrieval metadata, rerun checks. Retain missing-data flags. Do not treat a trade-value/quantity ratio as a product price without composition and unit checks. A future Monte Carlo extension needs justified distributions and dependence assumptions plus sensitivity analysis.
+- [CBP guidance, October 29, 2026](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931): additional 50% Section 338 duty, revised coverage effective October 30, entry exceptions and implementation. The covered-share slider is assumed, not a measured effective duty rate. The selected five codes are documented in the existing tariff-policy metadata.
+- [Proclamation and annexes](https://www.govinfo.gov/content/pkg/FR-2026-10-30/pdf/2026-22292.pdf): official policy scope. Main versus broader study tiers do not determine whether an entry is covered.
+- [New York Fed, Amiti, Heise and Weinstein, October 6, 2026](https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/): approximately 90% pass-through at the U.S. import border, based on broad goods evidence through February 2026. It is a fixed benchmark, not an estimate for these individual Canadian medical categories or patient prices. Applying it linearly to a 50% additional duty is a modelling approximation.
+- [USITC DataWeb](https://dataweb.usitc.gov/trade/search/Import/HTS): stored source values. The inputs file records the imports.json digest; actual extraction date remains November 11.
+
+Sources reconsulted December 1; recorded data retrieval dates have not been changed. Machine-readable source register: us-mc-sources.json.
+
+## Ontario context, separately
+
+The numerical Ontario Monte Carlo has been retired. Ontario's supplier restrictions are a procurement-policy issue, not an application of the U.S. tariff to Canadian buyers. Excluding an ineligible supplier can require a different supplier, product specification or delivery plan; higher acquisition costs can pressure public budgets. Actual prices, supplier eligibility, clinical equivalence, exemptions and delivery performance are required to estimate those outcomes. The observed import-origin data do not establish that purchases disappear or that alternatives are necessarily lower quality.
+
+The five highlighted Ontario groups had no matches in the published Canadian counter-tariff list reviewed. [Finance Canada's relief finder](https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-goods-us/tariff-relief-finder.html) and the [United States Surtax Remission Order (2025)](https://laws-lois.justice.gc.ca/eng/Regulations/SOR-2025-122/FullText.html) document conditional healthcare remission. The law reviewed was current to November 12 and last amended November 9, 2026. These sources do not verify a blanket future pledge by the Prime Minister or guarantee relief for every entry. No such pledge is attributed on the dashboard.
+
+## Files and reproduction
+
+- data/us-mc-inputs.json and JS wrapper: five source categories, tiers, dates, original digest and defaults.
+- us-mc-model.js: same calculation code used by browser and Node tests.
+- us-mc-ui.js: controls, chart and downloads.
+- data/us-mc-default-results.json and us-mc-default-summary.csv: saved default results.
+- scripts/build_us_mc_inputs.py: rebuilds inputs from imports.json and tariff-policy.json; does not fetch observations.
+- scripts/test_us_mc.cjs: checks every source baseline, exact all-five/main totals, 45% arithmetic, zero-variation/coverage cases, seeded repeatability, aggregation, validation and exports.
+
+Run python3 scripts/build_us_mc_inputs.py, then node scripts/test_us_mc.cjs --write-default. Browser exports include all selected category costs, full draws and reproducible settings. Original Ontario and deterministic U.S. code/data are historical archives only; see analysis-status.json for their retirement status.

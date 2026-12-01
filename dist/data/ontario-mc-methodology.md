@@ -1,3 +1,7 @@
+# RETIRED: Ontario hypothetical cost model
+
+Retired December 1, 2026. The dashboard no longer presents this model. Ontario procurement is now discussed qualitatively; the active numerical analysis is U.S. continued purchasing with 90% pass-through. See cost-methodology.md. The notes below preserve the earlier experiment for reproducibility and must not be treated as the current dashboard method.
+
 # Ontario: five-group Monte Carlo stress test
 
 Prepared December 1, 2026. Local dashboard analysis. Horizon: a hypothetical annual 2027 scenario. Currency: nominal CAD. Trade direction: U.S.-origin imports cleared through Ontario customs. This is separate from the dashboard's Canada-to-U.S. Section 338 analysis.
